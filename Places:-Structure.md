@@ -59,7 +59,7 @@ This is basically the *model* used when creating or updating Places.
     - `url` (required)
       - **Valid values:** Valid url
     - `type` (optional)
-      - **Valid values:** `website`, `twitter`, `facebook`, `linkedin` (types will be expanded upon)
+      - **Valid values:** `website`, `twitter`, `facebook`, `instagram`, `linkedin` (types will be expanded upon)
 - `personas` (optional)
   - **Valid values:** Array of persona objects
     - **Example:**
