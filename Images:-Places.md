@@ -1,6 +1,6 @@
 ## Add image to Place
 ```
-POST /publicapi/places/{url}/images
+POST /publicapi/places/{url}/images?key=YOUR_API_KEY
 ```
 
 #### URL parameters
