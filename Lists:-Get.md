@@ -7,12 +7,10 @@ GET /publicapi/lists/{url}
 
 Returns a single list by its `url`.
 
-In addition to the List's own properties, there are 2 extra arrays:
+In addition to the List's own properties, there is an extra array:
 
 * `places`  
 This array contains all the Places that belong to this List
-* `children`  
-This array contains all the Lists that belong to this List
 
 ## Example
 
@@ -64,43 +62,44 @@ GET https://place.guru/publicapi/lists/snpxdnn-9wycamd-togvroq?key=YOUR_API_KEY
             "type": "twitter"
         }
     ],
-    "opening_hours": [
+    "opening_hours": {
+        "note": "Business opening hours",
+        "hours": [
+            {
+                "day": "1",
+                "open": "08:30",
+                "close": "17:00"
+            },
+            {
+                "day": "2",
+                "open": "08:30",
+                "close": "12:00"
+            },
+            {
+                "day": "2",
+                "open": "13:30",
+                "close": "17:00"
+            },
+            {
+                "day": "5",
+                "open": "08:30",
+                "close": "17:00"
+            }
+        ]
+    },
+    "events": [
         {
-            "note": "Business opening hours",
-            "hours": [
-                {
-                    "day": "1",
-                    "open": "08:30",
-                    "close": "17:00"
-                },
-                {
-                    "day": "2",
-                    "open": "08:30",
-                    "close": "12:00"
-                },
-                {
-                    "day": "2",
-                    "open": "13:30",
-                    "close": "17:00"
-                },
-                {
-                    "day": "5",
-                    "open": "08:30",
-                    "close": "17:00"
-                }
-            ]
-        }
-    ],
-    "availability": [
-        {
+            "name": "Awesome event",
             "start": "1-1-2017",
+            "tstart": "09:00",
             "end": "25-02-2017",
-            "note": "Only available via phone"
+            "tend": "19:00",
+            "note": "Be there!"
         },
         {
+            "name": "Another event",
             "start": "28-02-2017",
-            "end": "14-03-2017",
-            "note": "We're on ski break"
+            "end": "14-03-2017"
         }
     ],
     "images": [],
@@ -133,6 +132,5 @@ GET https://place.guru/publicapi/lists/snpxdnn-9wycamd-togvroq?key=YOUR_API_KEY
             "geolat": 60.54323196,
             "geolng": 30.32143211
         }
-    ],
-    "children": []
+    ]
 ```
