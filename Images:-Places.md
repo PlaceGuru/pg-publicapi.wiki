@@ -40,7 +40,7 @@ You can view images by going to the url
 
 ## Remove image from Place
 ```
-DELETE /publicapi/places/{url}/images/{id}
+DELETE /publicapi/places/{url}/images/{id}?key=YOUR_API_KEY
 ```
 
 #### URL parameters
