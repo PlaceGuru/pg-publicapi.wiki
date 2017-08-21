@@ -1,4 +1,4 @@
-## Add Places/Lists to Lists
+## Add Placesto Lists
 ```
 POST /publicapi/lists/{url}/add
 ```
@@ -11,9 +11,6 @@ POST /publicapi/lists/{url}/add
 - `places` (optional)
   - **Valid values:** Array of urls for places you want to attach
     - **Example:** `[ "q0ialsa-olpru23-wfcppax" , "ycn1ly5-gpqwwrg-91yvi8a" ]`
-- `children` (optional)
-  - **Valid values:** Array of urls for lists you want to attach
-    - **Example:** `[ "q1pwd1r-bj9uuqf-l8uzppb" , "listty45-432rez43-432aqaz" ]`
 
 ## Example
 
@@ -25,10 +22,6 @@ POST /publicapi/lists/{url}/add
   "places": [
     "q0ialsa-olpru23-wfcppax",
     "ycn1ly5-gpqwwrg-91yvi8a"
-  ],
-  "children": [
-    "q1pwd1r-bj9uuqf-l8uzppb",
-    "listty45-432rez43-432aqaz"
   ]
 }
 ```
@@ -49,20 +42,8 @@ POST /publicapi/lists/{url}/add
     "comment_counter": 0,
     "favourite_counter": 0,
     "mails_enabled": false,
-    "videos": [
-        "https://www.youtube.com/embed/zy41l5iYoBw",
-        "https://player.vimeo.com/video/192438480"
-    ],
-    "personas": [
-        {
-            "name": "Your name",
-            "title": "Your company title"
-        },
-        {
-            "name": "Your CTO's name",
-            "title": "Company CTO"
-        }
-    ],
+    "videos": [ ... ],
+    "personas": [ ... ],
     "links": [],
     "opening_hours": [],
     "availability": [],
@@ -92,24 +73,11 @@ POST /publicapi/lists/{url}/add
             "geolat": 60.54323196,
             "geolng": 30.32143211
         }
-    ],
-    "children": [
-        {
-            "name": "My first API List",
-            "url": "q1pwd1r-bj9uuqf-l8uzppb",
-            "description": "My list description goes here."
-        },
-        {
-            "name": "My other API List",
-            "url": "listty45-432rez43-432aqaz",
-            "description": "My list description goes here."
-        }
-    ],
-    "invited": []
+    ]
 }
 ```
 
-## Remove places/lists to lists
+## Remove places from lists
 ```
 POST /publicapi/lists/{url}/remove
 ```
@@ -122,9 +90,6 @@ POST /publicapi/lists/{url}/remove
 - `places` (optional)
   - **Valid values:** Array of urls for places you want to remove
     - **Example:** `[ "azerty1-432rez43-432azer" , "qwerty45-432rez43-432azer" ]`
-- `children` (optional)
-  - **Valid values:** Array of urls for lists you want to remove
-    - **Example:** `[ "listay1-432rez43-432azer" , "listty45-432rez43-432aqaz" ]`
 
 ## Example
 
@@ -136,10 +101,6 @@ POST /publicapi/lists/{url}/remove
   "places": [
     "azerty1-432rez43-432azer",
     "qwerty45-432rez43-432azer"
-  ],
-  "children": [
-    "listay1-432rez43-432azer",
-    "listty45-432rez43-432aqaz"
   ]
 }
 ```
@@ -160,28 +121,14 @@ POST /publicapi/lists/{url}/remove
     "comment_counter": 0,
     "favourite_counter": 0,
     "mails_enabled": false,
-    "videos": [
-        "https://www.youtube.com/embed/zy41l5iYoBw",
-        "https://player.vimeo.com/video/192438480"
-    ],
-    "personas": [
-        {
-            "name": "Your name",
-            "title": "Your company title"
-        },
-        {
-            "name": "Your CTO's name",
-            "title": "Company CTO"
-        }
-    ],
+    "videos": [ ... ],
+    "personas": [ ... ],
     "links": [],
     "opening_hours": [],
     "availability": [],
     "images": [],
     "tags": [],
     "custom_url": null,
-    "places": [],
-    "children": [],
-    "invited": []
+    "places": []
 }
 ```
