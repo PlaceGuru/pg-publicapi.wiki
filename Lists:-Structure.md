@@ -99,59 +99,41 @@ This is basically the *model* used when creating or updating Lists.
     - `note` (optional)
       - **Valid values:** Text string of maximum 1023 characters
 - `opening_hours` (optional)
-  - **Valid values:** Array of opening_hour objects  
+  - **Valid values:** opening_hour Object  
     - **Example:**
     ```
-    [
-      {
-        "note": "Business opening hours",
-        "hours": [
-          {
-            "day":"1",
-        	  "open":"08:30",
-        	  "close":"17:00"
-        	},
-          {
-            "day":"2",
-            "open":"08:30",
-            "close":"12:00"
-          },
-          {
-            "day":"2",
-            "open":"13:30",
-            "close":"17:00"
-          },
-          {
-            "day":"5",
-            "open":"08:30",
-            "close":"17:00"
-          }
-        ]
-      },
-      {
-        "note": "Callcenter opening hours",
-        "hours": [
-          {
-            "day":"1",
-            "open":"08:30",
-            "close":"23:00"
-          },
-          {
-            "day":"2",
-            "open":"08:30",
-            "close":"23:00"
-          },
-          {
-            "day":"5",
-            "open":"08:30",
-            "close":"23:00"
-          }
-        ]
-      }
-    ]
+    {
+      "note": "Business opening hours",
+      "hide_closed": true,
+      "hours": [
+        {
+          "day":"1",
+      	  "open":"08:30",
+          "close":"17:00"
+     	},
+        {
+          "day":"2",
+          "open":"08:30",
+          "close":"12:00"
+        },
+        {
+          "day":"2",
+          "open":"13:30",
+          "close":"17:00"
+        },
+        {
+          "day":"5",
+          "open":"08:30",
+          "close":"17:00"
+        }
+      ]
+    }
     ```
     - `note` (optional)
       - **Valid values:** Text string of maximum 1023 characters
+    - `hide_closed` (optional)
+      - **Valid values:** `true` or `false`
+      - **Default:** `false`
     - `hours` (required)
       - **Valid values:** Hours object, you can have multiple Hours objects for the same day
         - `day` (required)
