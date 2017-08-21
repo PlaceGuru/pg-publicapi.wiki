@@ -79,31 +79,40 @@ This is basically the *model* used when creating or updating Places.
       - **Valid values:** Text string of maximum 120 characters  
     - `title` (optional)
       - **Valid values:** Text string of maximum 255 characters
-- `availability` (optional)
-  - **Valid values:** Array of availiability objects
+- `events` (optional)
+  - **Valid values:** Array of event objects
     - **Example:**
     ```
     [
       {
-        "start" : "1-1-2017",
+        "name": "Awesome event",
+        "start": "1-1-2017",
+        "tstart": "09:00",
         "end": "25-02-2017",
-        "note" : "Only available via phone"
+        "tend": "19:00",
+        "note": "Be there!"
       },
       {
+        "name": "Another event",
         "start" : "28-02-2017",
-        "end": "14-03-2017",
-        "note" : "We're on ski break"
+        "end": "14-03-2017"
       }
     ]
     ```
+    - `name` (optional)
+      - **Valid values:** Text string of maximum 120 characters
     - `start` (required)
       - **Valid values:** Date with format d-m-Y
     - `end` (optional)
       - **Valid values:** Date with format d-m-Y
+    - `tstart` (required)
+      - **Valid values:** Time with format hh:mm
+    - `tend` (optional)
+      - **Valid values:** Time with format hh:mm
     - `note` (optional)
       - **Valid values:** Text string of maximum 1023 characters
 - `opening_hours` (optional)
-  - **Valid values:** opening_hour Object  
+  - **Valid values:** opening_hours Object  
     - **Example:**
     ```
     {
