@@ -1,4 +1,4 @@
-## Add Placesto Lists
+## Add Places to Lists
 ```
 POST /publicapi/lists/{url}/add
 ```
