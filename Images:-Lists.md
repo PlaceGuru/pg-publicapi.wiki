@@ -1,6 +1,6 @@
 ## Add image to List
 ```
-POST /publicapi/lists/{url}/images
+POST /publicapi/lists/{url}/images?key=YOUR_API_KEY
 ```
 
 #### URL parameters
@@ -40,7 +40,7 @@ You can view images by going to the url
 
 ## Remove image from List
 ```
-DELETE /publicapi/lists/{url}/images/{id}
+DELETE /publicapi/lists/{url}/images/{id}?key=YOUR_API_KEY
 ```
 
 #### URL parameters
