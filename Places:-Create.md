@@ -46,45 +46,46 @@ POST https://place.guru/publicapi/places?key=YOUR_API_KEY
       "title": "Company CTO"
     }
   ],
-  "availability": [
+  "events": [
     {
-      "start" : "1-1-2017",
+      "name": "Awesome event",
+      "start": "1-1-2017",
+      "tstart": "09:00",
       "end": "25-02-2017",
-      "note" : "Only available via phone"
+      "tend": "19:00",
+      "note": "Be there!"
     },
     {
-      "start" : "28-02-2017",
-      "end": "14-03-2017",
-      "note" : "We're on ski break"
+      "name": "Another event",
+      "start": "28-02-2017",
+      "end": "14-03-2017"
     }
   ],
-  "opening_hours": [
-    {
-      "note": "Business opening hours",
-      "hours": [
-        {
-          "day":"1",
-          "open":"08:30",
-          "close":"17:00"
-        },
-        {
-          "day":"2",
-          "open":"08:30",
-          "close":"12:00"
-        },
-        {
-          "day":"2",
-          "open":"13:30",
-          "close":"17:00"
-        },
-        {
-          "day":"5",
-          "open":"08:30",
-          "close":"17:00"
-        }
-      ]
-    }
-  ],
+  "opening_hours": {
+    "note": "Business opening hours",
+    "hours": [
+      {
+        "day":"1",
+        "open":"08:30",
+        "close":"17:00"
+      },
+      {
+        "day":"2",
+        "open":"08:30",
+        "close":"12:00"
+      },
+      {
+        "day":"2",
+        "open":"13:30",
+        "close":"17:00"
+      },
+      {
+        "day":"5",
+        "open":"08:30",
+        "close":"17:00"
+      }
+    ]
+  },
   "tags": [ "tag", "your", "place" ],
   "custom_url": "my_custom_url",
   "custom_marker": 32
@@ -120,18 +121,46 @@ Note the `url` field, this is the identifier of a place.
       "title": "Company CTO"
     }
   ],
-  "availability": [
+  "events": [
     {
+      "name": "Awesome event",
       "start": "1-1-2017",
+      "tstart": "09:00",
       "end": "25-02-2017",
-      "note": "Only available via phone"
+      "tend": "19:00",
+      "note": "Be there!"
     },
     {
+      "name": "Another event",
       "start": "28-02-2017",
-      "end": "14-03-2017",
-      "note": "We're on ski break"
+      "end": "14-03-2017"
     }
   ],
+  "opening_hours": {
+    "note": "Business opening hours",
+    "hours": [
+      {
+        "day":"1",
+        "open":"08:30",
+        "close":"17:00"
+      },
+      {
+        "day":"2",
+        "open":"08:30",
+        "close":"12:00"
+      },
+      {
+        "day":"2",
+        "open":"13:30",
+        "close":"17:00"
+      },
+      {
+        "day":"5",
+        "open":"08:30",
+        "close":"17:00"
+      }
+    ]
+  },
   "links": [
     {
       "url": "http://my.site.com",
@@ -140,33 +169,6 @@ Note the `url` field, this is the identifier of a place.
     {
       "url": "https://twitter.com/myCompany",
       "type": "twitter"
-    }
-  ],
-  "opening_hours": [
-    {
-      "note": "Business opening hours",
-      "hours": [
-        {
-          "day": "1",
-          "open": "08:30",
-          "close": "17:00"
-        },
-        {
-          "day": "2",
-          "open": "08:30",
-          "close": "12:00"
-        },
-        {
-          "day": "2",
-          "open": "13:30",
-          "close": "17:00"
-        },
-        {
-          "day": "5",
-          "open": "08:30",
-          "close": "17:00"
-        }
-      ]
     }
   ],
   "suggested_address": "41K-17, Leningradskaya oblast', Russia, 188730",
