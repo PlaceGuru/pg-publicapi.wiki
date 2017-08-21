@@ -60,43 +60,44 @@ GET https://place.guru/publicapi/places?key=YOUR_API_KEY
                 "type": "twitter"
             }
         ],
-        "opening_hours": [
+        "opening_hours": {
+            "note": "Business opening hours",
+            "hours": [
+                {
+                    "day": "1",
+                    "open": "08:30",
+                    "close": "17:00"
+                },
+                {
+                    "day": "2",
+                    "open": "08:30",
+                    "close": "12:00"
+                },
+                {
+                    "day": "2",
+                    "open": "13:30",
+                    "close": "17:00"
+                },
+                {
+                    "day": "5",
+                    "open": "08:30",
+                    "close": "17:00"
+                }
+            ]
+        },
+        "events": [
             {
-                "note": "Business opening hours",
-                "hours": [
-                    {
-                        "day": "1",
-                        "open": "08:30",
-                        "close": "17:00"
-                    },
-                    {
-                        "day": "2",
-                        "open": "08:30",
-                        "close": "12:00"
-                    },
-                    {
-                        "day": "2",
-                        "open": "13:30",
-                        "close": "17:00"
-                    },
-                    {
-                        "day": "5",
-                        "open": "08:30",
-                        "close": "17:00"
-                    }
-                ]
-            }
-        ],
-        "availability": [
-            {
+                "name": "Awesome event",
                 "start": "1-1-2017",
+                "tstart": "09:00",
                 "end": "25-02-2017",
-                "note": "Only available via phone"
+                "tend": "19:00",
+                "note": "Be there!"
             },
             {
+                "name": "Another event",
                 "start": "28-02-2017",
-                "end": "14-03-2017",
-                "note": "We're on ski break"
+                "end": "14-03-2017"
             }
         ],
         "images": [
@@ -108,18 +109,9 @@ GET https://place.guru/publicapi/places?key=YOUR_API_KEY
             }
         ],
         "tags": [
-            {
-                "id": 103,
-                "name": "tag"
-            },
-            {
-                "id": 104,
-                "name": "your"
-            },
-            {
-                "id": 105,
-                "name": "place"
-            }
+            "tag",
+            "your",
+            "place"
         ],
         "custom_url": null,
         "custom_marker": [
@@ -178,59 +170,51 @@ GET https://place.guru/publicapi/places?key=YOUR_API_KEY
                 "type": "twitter"
             }
         ],
-        "opening_hours": [
+        "opening_hours": {
+            "note": "Business opening hours",
+            "hours": [
+                {
+                    "day": "1",
+                    "open": "08:30",
+                    "close": "17:00"
+                },
+                {
+                    "day": "2",
+                    "open": "08:30",
+                    "close": "12:00"
+                },
+                {
+                    "day": "2",
+                    "open": "13:30",
+                    "close": "17:00"
+                },
+                {
+                    "day": "5",
+                    "open": "08:30",
+                    "close": "17:00"
+                }
+            ]
+        },
+        "events": [
             {
-                "note": "Business opening hours",
-                "hours": [
-                    {
-                        "day": "1",
-                        "open": "08:30",
-                        "close": "17:00"
-                    },
-                    {
-                        "day": "2",
-                        "open": "08:30",
-                        "close": "12:00"
-                    },
-                    {
-                        "day": "2",
-                        "open": "13:30",
-                        "close": "17:00"
-                    },
-                    {
-                        "day": "5",
-                        "open": "08:30",
-                        "close": "17:00"
-                    }
-                ]
-            }
-        ],
-        "availability": [
-            {
+                "name": "Awesome event",
                 "start": "1-1-2017",
+                "tstart": "09:00",
                 "end": "25-02-2017",
-                "note": "Only available via phone"
+                "tend": "19:00",
+                "note": "Be there!"
             },
             {
+                "name": "Another event",
                 "start": "28-02-2017",
-                "end": "14-03-2017",
-                "note": "We're on ski break"
+                "end": "14-03-2017"
             }
         ],
         "images": [],
         "tags": [
-            {
-                "id": 103,
-                "name": "tag"
-            },
-            {
-                "id": 104,
-                "name": "your"
-            },
-            {
-                "id": 105,
-                "name": "place"
-            }
+            "tag",
+            "your",
+            "place"
         ],
         "custom_url": "my_custom_url",
         "custom_marker": [
