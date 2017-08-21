@@ -3,7 +3,7 @@ GET /publicapi/lists
 ```
 
 Returns a collection of all your Lists.  
-This does **not** include the places/lists attached to these lists.
+This does **not** include the places attached to these lists.
 
 ## Example
 
