@@ -1,16 +1,14 @@
-This is the complete structure for a List, excluding images.  
-Only 1 field is required (`name`), and is only required when creating a new List.
+This is the complete structure for a Map, excluding images.  
+Only 1 field is required (`name`), and is only required when creating a new Map.
 
-This is basically the *model* used when creating or updating Lists.
+This is basically the *model* used when creating or updating Maps.
 
 - `name` (required)
   - **Valid values:** Text string of maximum 45 characters
-- `list_url` (optional)
-  - **Valid values:** `url` identifier of the List you want to immediately attach this List to upon creation/update
 - `description` (optional)
   - **Valid values:** Text string of maximum 65554 characters, supports **markdown** format
 - `published` (optional)
-  - **Description:** Whether the List shows up in explore or not
+  - **Description:** Whether the Map shows up in explore or not
   - **Valid values:** `true` or `false`
   - **Default:** `false`
 - `comments_enabled` (optional)
@@ -18,7 +16,7 @@ This is basically the *model* used when creating or updating Lists.
   - **Valid values:** `true` or `false`
   - **Default:** `true`
 - `mails_enabled` (optional)
-  - **Description:** Enable e-mail updates when there is activity in the List (new comments)
+  - **Description:** Enable e-mail updates when there is activity in the Map (new comments)
   - **Valid values:** `true` or `false`
   - **Default:** `true`
 - `address` (optional)
@@ -158,7 +156,7 @@ This is basically the *model* used when creating or updating Lists.
     [ 
       "tag", 
       "your",
-      "list" 
+      "map" 
     ]
     ```
 - `custom_url` (optional)
