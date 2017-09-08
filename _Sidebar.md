@@ -10,14 +10,14 @@
 * [Restore](https://github.com/PlaceGuru/pg-publicapi/wiki/Places:-Restore)
 
 ## Maps
-* [Structure](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Structure)
-* [Create](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Create)
-* [Get All](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Get-All)
-* [Get](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Get)
-* [Update](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Update)
-* [Delete](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Delete)
-* [Restore](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Restore)
-* [Add/remove Places from Map](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Manage)
+* [Structure](https://github.com/PlaceGuru/pg-publicapi/wiki/Maps:-Structure)
+* [Create](https://github.com/PlaceGuru/pg-publicapi/wiki/Maps:-Create)
+* [Get All](https://github.com/PlaceGuru/pg-publicapi/wiki/Maps:-Get-All)
+* [Get](https://github.com/PlaceGuru/pg-publicapi/wiki/Maps:-Get)
+* [Update](https://github.com/PlaceGuru/pg-publicapi/wiki/Maps:-Update)
+* [Delete](https://github.com/PlaceGuru/pg-publicapi/wiki/Maps:-Delete)
+* [Restore](https://github.com/PlaceGuru/pg-publicapi/wiki/Maps:-Restore)
+* [Add/remove Places from Map](https://github.com/PlaceGuru/pg-publicapi/wiki/Maps:-Manage)
 
 ## Images
 * [Add/remove from Place](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Places)
