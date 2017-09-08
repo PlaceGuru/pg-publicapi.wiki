@@ -9,7 +9,7 @@
 * [Delete](https://github.com/PlaceGuru/pg-publicapi/wiki/Places:-Delete)
 * [Restore](https://github.com/PlaceGuru/pg-publicapi/wiki/Places:-Restore)
 
-## Lists
+## Maps
 * [Structure](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Structure)
 * [Create](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Create)
 * [Get All](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Get-All)
@@ -17,11 +17,11 @@
 * [Update](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Update)
 * [Delete](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Delete)
 * [Restore](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Restore)
-* [Add/remove Places/Lists from List](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Manage)
+* [Add/remove Places from Map](https://github.com/PlaceGuru/pg-publicapi/wiki/Lists:-Manage)
 
 ## Images
 * [Add/remove from Place](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Places)
-* [Add/remove from List](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Lists)
+* [Add/remove from Map](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Lists)
 
 ## Custom Markers
 * [Get All](https://github.com/PlaceGuru/pg-publicapi/wiki/Custom-Markers:-Get-All)
