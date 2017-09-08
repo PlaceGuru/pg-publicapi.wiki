@@ -9,8 +9,8 @@ This is basically the *model* used when creating or updating Places.
   - **Valid values:** Latitude between -90 and 90
 - `geolng` (required)
   - **Valid values:** Longitude between -180 and 180
-- `list_url` (optional)
-  - **Valid values:** `url` identifier of the List you want to immediately attach this Place to upon creation/update
+- `map_url` (optional)
+  - **Valid values:** `url` identifier of the Map you want to immediately attach this Place to upon creation/update
 - `description` (optional)
   - **Valid values:** Text string of maximum 65554 characters, supports **markdown** format
 - `published` (optional)
