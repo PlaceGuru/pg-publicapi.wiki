@@ -1,10 +1,10 @@
-## Add image to List
+## Add image to Map
 ```
-POST /publicapi/lists/{url}/images?key=YOUR_API_KEY
+POST /publicapi/maps/{url}/images?key=YOUR_API_KEY
 ```
 
 #### URL parameters
-- `url` The identifying url of a List
+- `url` The identifying url of a Map
 
 #### Arguments
 - `image` (required)
@@ -22,7 +22,7 @@ POST /publicapi/lists/{url}/images?key=YOUR_API_KEY
 ```
 
 **Note:** The returned `id`, is the identifier of the image.  
-This identifier is used when you want to remove the image from this List.  
+This identifier is used when you want to remove the image from this Map.  
 The path is the filename of the image on our own server.  
 You can view images by going to the url  
 `https://place.guru/imagecache/{size}/{path}`
@@ -38,13 +38,13 @@ You can view images by going to the url
 - `path` refers to the path attribute returned by the image
 
 
-## Remove image from List
+## Remove image from Map
 ```
-DELETE /publicapi/lists/{url}/images/{id}?key=YOUR_API_KEY
+DELETE /publicapi/maps/{url}/images/{id}?key=YOUR_API_KEY
 ```
 
 #### URL parameters
-- `url` The identifying url of a List
+- `url` The identifying url of a Map
 - `id` The id of the image you want to remove
 
 #### Response
