@@ -1,12 +1,12 @@
 ```
-PUT /publicapi/lists/{url}
+PUT /publicapi/maps/{url}
 ```
 
 #### URL parameters
-- `url` The identifying url of a List
+- `url` The identifying url of a Map
 
 #### Note
-Updating a List uses the same structure as the one used for creating a List.  
+Updating a Map uses the same structure as the one used for creating a Map.  
 If you want to empty a field, just add the key of the field, and an empty string/array after.
 
 Fields that are not specified, won't be changed.
@@ -15,16 +15,16 @@ Regarding arrays, such as `personas`, `tags`, `videos`, `links`, `opening_hours`
 If you add them to your request, the whole previous array will be overwritten.  
 So, if you already had 1 persona for example, if you want to add a 2nd, you have to send both personas in the request.
 
-This API-endpoint only allows you to update the fields of a list. If you want to **add or remove Places and Lists**, please refer to the corresponding page. 
+This API-endpoint only allows you to update the fields of a Map. If you want to **add or remove Places and Maps**, please refer to the corresponding page. 
 
 ## Example
 
-#### Original List
+#### Original Map
 ```
 {
   "url": "xljh6of-nuntyhp-n3mde0p",
-  "name": "My first API List",
-  "description": "My List description goes here.",
+  "name": "My first API Map",
+  "description": "My Map description goes here.",
   "published": true,
   "comments_enabled": true,
   "mails_enabled": false,
@@ -71,7 +71,7 @@ This API-endpoint only allows you to update the fields of a list. If you want to
 #### JSON Request
 
 ```
-PUT https://place.guru/publicapi/lists/xljh6of-nuntyhp-n3mde0p?key=YOUR_API_KEY
+PUT https://place.guru/publicapi/maps/xljh6of-nuntyhp-n3mde0p?key=YOUR_API_KEY
 ```
 
 ```
@@ -108,8 +108,8 @@ PUT https://place.guru/publicapi/lists/xljh6of-nuntyhp-n3mde0p?key=YOUR_API_KEY
 ```
 {
   "url": "xljh6of-nuntyhp-n3mde0p",
-  "name": "My first API List",
-  "description": "My List description goes here.",
+  "name": "My first API Map",
+  "description": "My Map description goes here.",
   "published": true,
   "comments_enabled": true,
   "mails_enabled": false,
