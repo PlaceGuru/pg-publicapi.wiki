@@ -15,7 +15,7 @@ DELETE https://place.guru/publicapi/places/onao39p-rmqj3rq-nnnkk2f?key=YOUR_API_
 #### JSON Response
 ```
 {
-  "message": "Place succesfully deleted",
+  "message": "Place successfully deleted",
   "code": "200"
 }
 ```
