@@ -1,10 +1,10 @@
-## Add Places to Lists
+## Add Places to Maps
 ```
-POST /publicapi/lists/{url}/add
+POST /publicapi/maps/{url}/add
 ```
 
 #### URL parameters
-- `url` The identifying url of a List
+- `url` The identifying url of a Map
 
 #### Arguments
 
@@ -15,7 +15,7 @@ POST /publicapi/lists/{url}/add
 ## Example
 
 #### JSON Request
-`POST https://place.guru/publicapi/lists/snpxdnn-9wycamd-togvroq/add?key=YOUR_API_KEY`
+`POST https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq/add?key=YOUR_API_KEY`
 
 ```
 {
@@ -31,8 +31,8 @@ POST /publicapi/lists/{url}/add
 ```
 {
     "url": "snpxdnn-9wycamd-togvroq",
-    "name": "My first API Place",
-    "description": "My List description goes here.",
+    "name": "My first API Map",
+    "description": "My Map description goes here.",
     "published": true,
     "address": "SomeRoad 13, SomeCity",
     "phone_number": "123-45678-90",
@@ -77,13 +77,13 @@ POST /publicapi/lists/{url}/add
 }
 ```
 
-## Remove places from lists
+## Remove places from Maps
 ```
-POST /publicapi/lists/{url}/remove
+POST /publicapi/maps/{url}/remove
 ```
 
 #### URL parameters
-- `url` The identifying url of a List
+- `url` The identifying url of a Map
 
 #### Arguments
 
@@ -94,7 +94,7 @@ POST /publicapi/lists/{url}/remove
 ## Example
 
 #### JSON Request
-`POST https://place.guru/publicapi/lists/snpxdnn-9wycamd-togvroq/remove?key=YOUR_API_KEY`
+`POST https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq/remove?key=YOUR_API_KEY`
 
 ```
 {
@@ -110,8 +110,8 @@ POST /publicapi/lists/{url}/remove
 ```
 {
     "url": "snpxdnn-9wycamd-togvroq",
-    "name": "My first API Place",
-    "description": "My List description goes here.",
+    "name": "My first API Map",
+    "description": "My Map description goes here.",
     "published": true,
     "address": "SomeRoad 13, SomeCity",
     "phone_number": "123-45678-90",
