@@ -1,5 +1,5 @@
 ```
-POST /publicapi/lists
+POST /publicapi/maps
 ```
 
 ## Example
@@ -7,13 +7,13 @@ POST /publicapi/lists
 #### JSON request
 
 ```
-POST https://place.guru/publicapi/lists?key=YOUR_API_KEY
+POST https://place.guru/publicapi/maps?key=YOUR_API_KEY
 ```
 
 ```JSON
 {
-  "name": "My first API List",
-  "description": "My List description goes here.",
+  "name": "My first API Map",
+  "description": "My Map description goes here.",
   "published": true,
   "comments_enabled": true,
   "mails_enabled": false,
@@ -90,15 +90,15 @@ POST https://place.guru/publicapi/lists?key=YOUR_API_KEY
 ```
 
 #### JSON Response
-Note the `url` field, this is the identifier of a List. 
+Note the `url` field, this is the identifier of a Map. 
 ```
 {
   "url": "xljh6of-nuntyhp-n3mde0p",
-  "name": "My first API List",
+  "name": "My first API Map",
   "published": true,
   "mails_enabled": false,
   "comments_enabled": true,
-  "description": "My List description goes here.",
+  "description": "My Map description goes here.",
   "address": "SomeRoad 13, SomeCity",
   "phone_number": "123-45678-90",
   "email": "you@company.com",
@@ -170,7 +170,7 @@ Note the `url` field, this is the identifier of a List.
   "tags": [
     "tag",
     "your",
-    "list"
+    "map"
   ]
 }
 ```
