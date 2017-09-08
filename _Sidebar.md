@@ -21,7 +21,7 @@
 
 ## Images
 * [Add/remove from Place](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Places)
-* [Add/remove from Map](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Lists)
+* [Add/remove from Map](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Maps)
 
 ## Custom Markers
 * [Get All](https://github.com/PlaceGuru/pg-publicapi/wiki/Custom-Markers:-Get-All)
