@@ -15,7 +15,7 @@ POST https://place.guru/publicapi/places/onao39p-rmqj3rq-nnnkk2f/restore?key=YOU
 #### JSON Response
 ```
 {
-  "message": "Place succesfully restored",
+  "message": "Place successfully restored",
   "code": "200"
 }
 ```
