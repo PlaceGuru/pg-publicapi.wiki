@@ -11,9 +11,11 @@ If you want to empty a field, just add the key of the field, and an empty string
 
 Fields that are not specified, won't be changed.
 
-Regarding arrays, such as `personas`, `tags`, `videos`, `links`, `opening_hours` and `availability`:  
+Regarding arrays, such as `personas`, `tags`, `videos`, `links` and `events`:  
 If you add them to your request, the whole previous array will be overwritten.  
 So, if you already had 1 persona for example, if you want to add a 2nd, you have to send both personas in the request.
+
+You can immediately add a Place to a Map by using the optional `map_url` attribute.
 
 ## Example
 
@@ -24,6 +26,7 @@ So, if you already had 1 persona for example, if you want to add a 2nd, you have
   "name": "My first API Place",
   "geolat": "60.543232",
   "geolng": "30.321432",
+  "map_url": "azerty-12345-qwerty",
   "description": "My place description goes here.",
   "published": true,
   "comments_enabled": true,
