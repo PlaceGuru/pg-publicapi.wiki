@@ -29,7 +29,7 @@ When you're unauthorised or your API key is invalid, you get a 401 response mess
 }
 ```
 
-When you want to update, get a certain Place/List and it's not found, you get a 404.
+When you want to update, get a certain Place or Map and it's not found, you get a 404.
 ```
 {
     "message": "Item not found",
