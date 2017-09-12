@@ -33,7 +33,7 @@ This is basically the *model* used when creating or updating Places.
 - `email` (optional)
   - **Valid values:** E-mail address of maximum 255 characters
 - `videos` (optional)
-  - **Valid values:** Array of urls for embedded videos
+  - **Valid values:** Array of urls for embedded videos, these can also be direct links to websites with videos on them.
     - **Example:** 
     ```
     [ 
