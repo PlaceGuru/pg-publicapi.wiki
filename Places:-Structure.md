@@ -1,5 +1,5 @@
 This is the complete structure for a Place, excluding images.  
-Only 3 fields are required (`name`, `geolat`, `geolng`), and these are only required when creating a new Place.
+Only a couple of fields are required (`name` and either `geolat` & `geolng` or `address`), and these are only required when creating a new Place.
 
 This is basically the *model* used when creating or updating Places.
 
