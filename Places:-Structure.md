@@ -11,7 +11,7 @@ This is basically the *model* used when creating or updating Places.
   - **Valid values:** Longitude between -180 and 180
 - `address` (required without geolat & geolng)
   - **Valid values:** Text string of maximum 255 characters
-  - **Note:** If you add places without the `geolat` and `geolng` attributes, and only an address, our server will figure out the appropriate coordinates. This can take a few moments though. While the server is figuring out the coordinates, the `geolat` and `geolng` attributes will temporarily be `-1024` in the server response. 
+  - **Note:** If you add places without the `geolat` and `geolng` attributes, and only an address, our server will figure out the appropriate coordinates based on the `address` attribute. This can take a few moments though. While the server is figuring out the coordinates, the `geolat` and `geolng` attributes will temporarily be `-1024` in the server response. 
 - `map_url` (optional)
   - **Valid values:** `url` identifier of the Map you want to immediately attach this Place to upon creation/update
 - `description` (optional)
