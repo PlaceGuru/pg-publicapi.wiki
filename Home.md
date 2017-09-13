@@ -1,5 +1,7 @@
 # Place.Guru public API documentation
 
+## The API is currently undergoing some maintenance and updating. Check back again soon.
+
 **ALL public api calls require the affix** `?key=YOUR_API_KEY`
 
 `POST`, `PUT` and `DELETE` requests can either be made with **form data** or **JSON-objects**  
