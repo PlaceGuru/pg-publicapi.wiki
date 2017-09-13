@@ -8,7 +8,7 @@ POST /publicapi/places
 **Note:** You can immediately add a Place to a Map by using the optional `map_id` attribute.
 
 ```
-POST https://place.guru/publicapi/places?key=YOUR_API_KEY
+POST https://place.guru/publicapi/places
 ```
 
 ```JSON
