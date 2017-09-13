@@ -75,7 +75,7 @@ You can immediately add a Place to a Map by using the optional `map_id` attribut
 #### JSON Request
 
 ```
-PUT https://place.guru/publicapi/places/xljh6of-nuntyhp-n3mde0p?key=YOUR_API_KEY
+PUT https://place.guru/publicapi/places/xljh6of-nuntyhp-n3mde0p
 ```
 
 ```
