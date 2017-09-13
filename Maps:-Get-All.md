@@ -19,7 +19,7 @@ GET https://place.guru/publicapi/maps?key=YOUR_API_KEY
 ```
 [
     {
-        "url": "snpxdnn-9wycamd-togvroq",
+        "id": "snpxdnn-9wycamd-togvroq",
         "name": "My first API Map",
         "description": "My Map description goes here.",
         "published": true,
@@ -100,7 +100,7 @@ GET https://place.guru/publicapi/maps?key=YOUR_API_KEY
         "custom_url": null
     },
     {
-        "url": "q1pwd1r-bj9uuqf-l8uzppb",
+        "id": "q1pwd1r-bj9uuqf-l8uzppb",
         "name": "Some other map",
         "description": "My Map description goes here.",
         "published": true,
