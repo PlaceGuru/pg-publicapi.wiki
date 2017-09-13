@@ -1,9 +1,9 @@
 ```
-DELETE /publicapi/maps/{url}
+DELETE /publicapi/maps/{id}
 ```
 
 #### URL parameters
-- `url` The identifying url of a Map
+- `id` The identifier of a Map
 
 ## Example
 
