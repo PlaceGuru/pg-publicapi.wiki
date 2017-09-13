@@ -1,9 +1,9 @@
 ```
-GET /publicapi/places/{url}
+GET /publicapi/places/{id}
 ```
 
 #### URL parameters
-- `url` The identifying url of a Place
+- `id` The identifier of a Place
 
 ## Example
 
@@ -17,7 +17,7 @@ GET https://place.guru/publicapi/places/onao39p-rmqj3rq-nnnkk2f?key=YOUR_API_KEY
 
 ```
 {
-    "url": "onao39p-rmqj3rq-nnnkk2f",
+    "id": "onao39p-rmqj3rq-nnnkk2f",
     "name": "My first API Place",
     "description": "My place description goes here.",
     "geolat": 60.54323196,
