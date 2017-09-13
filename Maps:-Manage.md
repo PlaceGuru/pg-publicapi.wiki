@@ -9,7 +9,7 @@ POST /publicapi/maps/{id}/add
 #### Arguments
 
 - `places` (optional)
-  - **Valid values:** Array of `id`s for places you want to attach
+  - **Valid values:** Array of ids for places you want to attach
     - **Example:** `[ "q0ialsa-olpru23-wfcppax" , "ycn1ly5-gpqwwrg-91yvi8a" ]`
 
 ## Example
@@ -88,7 +88,7 @@ POST /publicapi/maps/{id}/remove
 #### Arguments
 
 - `places` (optional)
-  - **Valid values:** Array of `id`s for places you want to remove
+  - **Valid values:** Array of ids for places you want to remove
     - **Example:** `[ "azerty1-432rez43-432azer" , "qwerty45-432rez43-432azer" ]`
 
 ## Example
