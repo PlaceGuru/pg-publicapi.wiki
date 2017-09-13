@@ -9,7 +9,7 @@ Returns a collection of all your Places.
 #### JSON request
 
 ```
-GET https://place.guru/publicapi/places?key=YOUR_API_KEY
+GET https://place.guru/publicapi/places
 ```
 
 #### JSON response
