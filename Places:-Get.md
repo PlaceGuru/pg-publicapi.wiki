@@ -10,7 +10,7 @@ GET /publicapi/places/{id}
 #### JSON request
 
 ```
-GET https://place.guru/publicapi/places/onao39p-rmqj3rq-nnnkk2f?key=YOUR_API_KEY
+GET https://place.guru/publicapi/places/onao39p-rmqj3rq-nnnkk2f
 ```
 
 #### JSON response
