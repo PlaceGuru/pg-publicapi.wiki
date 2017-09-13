@@ -17,7 +17,7 @@ GET https://place.guru/publicapi/places?key=YOUR_API_KEY
 ```
 [
     {
-        "url": "onao39p-rmqj3rq-nnnkk2f",
+        "id": "onao39p-rmqj3rq-nnnkk2f",
         "name": "My second API Place",
         "description": "My place description goes here.",
         "geolat": 60.54323196,
@@ -127,7 +127,7 @@ GET https://place.guru/publicapi/places?key=YOUR_API_KEY
         ]
     },
     {
-        "url": "xljh6of-nuntyhp-n3mde0p",
+        "id": "xljh6of-nuntyhp-n3mde0p",
         "name": "My first API Place",
         "description": "My place description goes here.",
         "geolat": 60.54323196,
