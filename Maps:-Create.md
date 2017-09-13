@@ -90,10 +90,10 @@ POST https://place.guru/publicapi/maps?key=YOUR_API_KEY
 ```
 
 #### JSON Response
-Note the `url` field, this is the identifier of a Map. 
+
 ```
 {
-  "url": "xljh6of-nuntyhp-n3mde0p",
+  "id": "xljh6of-nuntyhp-n3mde0p",
   "name": "My first API Map",
   "published": true,
   "mails_enabled": false,
