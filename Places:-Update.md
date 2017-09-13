@@ -3,7 +3,7 @@ PUT /publicapi/places/{id}
 ```
 
 #### URL parameters
-- `id` The identifier url of a Place
+- `id` The identifier of a Place
 
 #### Note
 Updating a place uses the same structure as the one used for creating a Place.  
