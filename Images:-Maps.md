@@ -1,10 +1,10 @@
 ## Add image to Map
 ```
-POST /publicapi/maps/{url}/images?key=YOUR_API_KEY
+POST /publicapi/maps/{id}/images?key=YOUR_API_KEY
 ```
 
 #### URL parameters
-- `url` The identifying url of a Map
+- `id` The identifier of a Map
 
 #### Arguments
 - `image` (required)
@@ -40,12 +40,12 @@ You can view images by going to the url
 
 ## Remove image from Map
 ```
-DELETE /publicapi/maps/{url}/images/{id}?key=YOUR_API_KEY
+DELETE /publicapi/maps/{id}/images/{image_id}?key=YOUR_API_KEY
 ```
 
 #### URL parameters
-- `url` The identifying url of a Map
-- `id` The id of the image you want to remove
+- `id` The identifier of a Map
+- `image_id` The id of the image you want to remove
 
 #### Response
 
