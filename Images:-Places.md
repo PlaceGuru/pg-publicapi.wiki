@@ -1,10 +1,10 @@
 ## Add image to Place
 ```
-POST /publicapi/places/{url}/images?key=YOUR_API_KEY
+POST /publicapi/places/{id}/images?key=YOUR_API_KEY
 ```
 
 #### URL parameters
-- `url` The identifying url of a Place
+- `id` The identifier of a Place
 
 #### Arguments
 - `image` (required)
@@ -40,12 +40,12 @@ You can view images by going to the url
 
 ## Remove image from Place
 ```
-DELETE /publicapi/places/{url}/images/{id}?key=YOUR_API_KEY
+DELETE /publicapi/places/{id}/images/{image_id}?key=YOUR_API_KEY
 ```
 
 #### URL parameters
-- `url` The identifying url of a place
-- `id` The id of the image you want to remove
+- `id` The identifier of a place
+- `image_id` The id of the image you want to remove
 
 #### JSON Response
 
