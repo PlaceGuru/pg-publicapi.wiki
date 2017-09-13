@@ -1,9 +1,9 @@
 ```
-POST /publicapi/maps/{url}/restore
+POST /publicapi/maps/{id}/restore
 ```
 
 #### URL parameters
-- `url` The identifying url of a Map
+- `id` The identifier of a Map
 
 ## Example
 
