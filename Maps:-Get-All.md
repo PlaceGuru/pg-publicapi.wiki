@@ -10,7 +10,7 @@ This does **not** include the places attached to these maps.
 #### JSON request
 
 ```
-GET https://place.guru/publicapi/maps?key=YOUR_API_KEY
+GET https://place.guru/publicapi/maps
 ```
 
 #### JSON response
