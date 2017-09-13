@@ -1,9 +1,9 @@
 ```
-PUT /publicapi/maps/{url}
+PUT /publicapi/maps/{id}
 ```
 
 #### URL parameters
-- `url` The identifying url of a Map
+- `id` The identifier of a Map
 
 #### Note
 Updating a Map uses the same structure as the one used for creating a Map.  
@@ -22,7 +22,7 @@ This API-endpoint only allows you to update the fields of a Map. If you want to 
 #### Original Map
 ```
 {
-  "url": "xljh6of-nuntyhp-n3mde0p",
+  "id": "xljh6of-nuntyhp-n3mde0p",
   "name": "My first API Map",
   "description": "My Map description goes here.",
   "published": true,
