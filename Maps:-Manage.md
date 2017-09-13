@@ -1,15 +1,15 @@
 ## Add Places to Maps
 ```
-POST /publicapi/maps/{url}/add
+POST /publicapi/maps/{id}/add
 ```
 
 #### URL parameters
-- `url` The identifying url of a Map
+- `id` The identifier of a Map
 
 #### Arguments
 
 - `places` (optional)
-  - **Valid values:** Array of urls for places you want to attach
+  - **Valid values:** Array of `id`s for places you want to attach
     - **Example:** `[ "q0ialsa-olpru23-wfcppax" , "ycn1ly5-gpqwwrg-91yvi8a" ]`
 
 ## Example
@@ -30,7 +30,7 @@ POST /publicapi/maps/{url}/add
 
 ```
 {
-    "url": "snpxdnn-9wycamd-togvroq",
+    "id": "snpxdnn-9wycamd-togvroq",
     "name": "My first API Map",
     "description": "My Map description goes here.",
     "published": true,
@@ -53,7 +53,7 @@ POST /publicapi/maps/{url}/add
     "places": [
         {
             "name": "testName",
-            "url": "ycn1ly5-gpqwwrg-91yvi8a",
+            "id": "ycn1ly5-gpqwwrg-91yvi8a",
             "description": null,
             "country": "Philippines",
             "region": "Bicol",
@@ -64,7 +64,7 @@ POST /publicapi/maps/{url}/add
         },
         {
             "name": "My first API Place",
-            "url": "q0ialsa-olpru23-wfcppax",
+            "id": "q0ialsa-olpru23-wfcppax",
             "description": "My place description goes here.",
             "country": "Russia",
             "region": "Leningradskaya oblast'",
@@ -79,16 +79,16 @@ POST /publicapi/maps/{url}/add
 
 ## Remove places from Maps
 ```
-POST /publicapi/maps/{url}/remove
+POST /publicapi/maps/{id}/remove
 ```
 
 #### URL parameters
-- `url` The identifying url of a Map
+- `id` The identifier of a Map
 
 #### Arguments
 
 - `places` (optional)
-  - **Valid values:** Array of urls for places you want to remove
+  - **Valid values:** Array of `id`s for places you want to remove
     - **Example:** `[ "azerty1-432rez43-432azer" , "qwerty45-432rez43-432azer" ]`
 
 ## Example
@@ -109,7 +109,7 @@ POST /publicapi/maps/{url}/remove
 
 ```
 {
-    "url": "snpxdnn-9wycamd-togvroq",
+    "id": "snpxdnn-9wycamd-togvroq",
     "name": "My first API Map",
     "description": "My Map description goes here.",
     "published": true,
