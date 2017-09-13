@@ -1,9 +1,5 @@
 # Place.Guru public API documentation
 
-## The API is currently undergoing some maintenance and updating. Check back again soon.
-
-**ALL public api calls require the affix** `?key=YOUR_API_KEY`
-
 `POST`, `PUT` and `DELETE` requests can either be made with **form data** or **JSON-objects**  
 
 
@@ -12,9 +8,10 @@
 Request headers are usually
 ```
 Content-Type: application/json
+api-key: YOUR_API_KEY
 ```
 
-The exceptions are the API endpoints where you upload Images or Custom Markers.  
+The exceptions are the API endpoints where you upload Images or Custom Markers, do not add `Content-Type: application/json` for those.  
 
 
 Refer to the menu on the right for detailed information about all API endpoints.
