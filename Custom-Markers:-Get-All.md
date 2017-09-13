@@ -14,7 +14,7 @@ The full path to these images is as follows:
 #### JSON request
 
 ```
-GET https://place.guru/publicapi/custommarkers?key=YOUR_API_KEY
+GET https://place.guru/publicapi/custommarkers
 ```
 
 #### JSON response
