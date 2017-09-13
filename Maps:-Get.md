@@ -1,11 +1,11 @@
 ```
-GET /publicapi/maps/{url}
+GET /publicapi/maps/{id}
 ```
 
 #### URL parameters
-- `url` The identifying url of a List
+- `id` The identifier of a Map
 
-Returns a single map by its `url`.
+Returns a single map by its `id`.
 
 In addition to the properties of the map, there is an extra array:
 
@@ -25,8 +25,7 @@ GET https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq?key=YOUR_API_KEY
 
 ```
 {
-    "id": 120,
-    "url": "snpxdnn-9wycamd-togvroq",
+    "id": "snpxdnn-9wycamd-togvroq",
     "name": "My first API Map",
     "description": "My Map description goes here.",
     "published": true,
@@ -112,7 +111,7 @@ GET https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq?key=YOUR_API_KEY
     "places": [
         {
             "name": "testName",
-            "url": "ycn1ly5-gpqwwrg-91yvi8a",
+            "id": "ycn1ly5-gpqwwrg-91yvi8a",
             "description": null,
             "country": "Philippines",
             "region": "Bicol",
@@ -123,7 +122,7 @@ GET https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq?key=YOUR_API_KEY
         },
         {
             "name": "My first API Place",
-            "url": "q0ialsa-olpru23-wfcppax",
+            "id": "q0ialsa-olpru23-wfcppax",
             "description": "My place description goes here.",
             "country": "Russia",
             "region": "Leningradskaya oblast'",
