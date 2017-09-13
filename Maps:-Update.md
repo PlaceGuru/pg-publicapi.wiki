@@ -71,7 +71,7 @@ This API-endpoint only allows you to update the fields of a Map. If you want to 
 #### JSON Request
 
 ```
-PUT https://place.guru/publicapi/maps/xljh6of-nuntyhp-n3mde0p?key=YOUR_API_KEY
+PUT https://place.guru/publicapi/maps/xljh6of-nuntyhp-n3mde0p
 ```
 
 ```
