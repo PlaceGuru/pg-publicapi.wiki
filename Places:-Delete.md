@@ -1,9 +1,9 @@
 ```
-DELETE /publicapi/places/{url}
+DELETE /publicapi/places/{id}
 ```
 
 #### URL parameters
-- `url` The identifying url of a Place
+- `id` The identifier of a Place
 
 ## Example
 
