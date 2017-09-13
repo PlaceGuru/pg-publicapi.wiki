@@ -15,7 +15,7 @@ POST /publicapi/maps/{id}/add
 ## Example
 
 #### JSON Request
-`POST https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq/add?key=YOUR_API_KEY`
+`POST https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq/add`
 
 ```
 {
