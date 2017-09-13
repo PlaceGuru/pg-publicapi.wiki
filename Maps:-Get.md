@@ -17,7 +17,7 @@ This array contains all the Places that belong to this Map
 #### JSON request
 
 ```
-GET https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq?key=YOUR_API_KEY
+GET https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq
 ```
 
 #### JSON response
