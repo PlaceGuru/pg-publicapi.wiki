@@ -9,7 +9,7 @@ DELETE /publicapi/places/{id}
 
 #### JSON Request
 ```
-DELETE https://place.guru/publicapi/places/onao39p-rmqj3rq-nnnkk2f?key=YOUR_API_KEY
+DELETE https://place.guru/publicapi/places/onao39p-rmqj3rq-nnnkk2f
 ```
 
 #### JSON Response
