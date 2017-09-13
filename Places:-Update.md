@@ -1,9 +1,9 @@
 ```
-PUT /publicapi/places/{url}
+PUT /publicapi/places/{id}
 ```
 
 #### URL parameters
-- `url` The identifying url of a Place
+- `id` The identifier url of a Place
 
 #### Note
 Updating a place uses the same structure as the one used for creating a Place.  
@@ -15,14 +15,14 @@ Regarding arrays, such as `personas`, `tags`, `videos`, `links` and `events`:
 If you add them to your request, the whole previous array will be overwritten.  
 So, if you already had 1 persona for example, if you want to add a 2nd, you have to send both personas in the request.
 
-You can immediately add a Place to a Map by using the optional `map_url` attribute.
+You can immediately add a Place to a Map by using the optional `map_id` attribute.
 
 ## Example
 
 #### Original Place
 ```
 {
-  "url": "xljh6of-nuntyhp-n3mde0p",
+  "id": "xljh6of-nuntyhp-n3mde0p",
   "name": "My first API Place",
   "geolat": "60.543232",
   "geolng": "30.321432",
@@ -114,7 +114,7 @@ PUT https://place.guru/publicapi/places/xljh6of-nuntyhp-n3mde0p?key=YOUR_API_KEY
 
 ```
 {
-  "url": "xljh6of-nuntyhp-n3mde0p",
+  "id": "xljh6of-nuntyhp-n3mde0p",
   "name": "My first API Place",
   "geolat": "60.543232",
   "geolng": "30.321432",
