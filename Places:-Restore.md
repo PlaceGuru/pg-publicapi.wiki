@@ -1,9 +1,9 @@
 ```
-POST /publicapi/places/{url}/restore
+POST /publicapi/places/{id}/restore
 ```
 
 #### URL parameters
-- `url` The identifying url of a place
+- `id` The identifier of a place
 
 ## Example
 
