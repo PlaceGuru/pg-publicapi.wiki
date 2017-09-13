@@ -5,7 +5,7 @@ POST /publicapi/places
 ## Example
 
 #### JSON request
-**Note:** You can immediately add a Place to a Map by using the optional `map_url` attribute.
+**Note:** You can immediately add a Place to a Map by using the optional `map_id` attribute.
 
 ```
 POST https://place.guru/publicapi/places?key=YOUR_API_KEY
@@ -16,7 +16,7 @@ POST https://place.guru/publicapi/places?key=YOUR_API_KEY
   "name": "My first API Place",
   "geolat": "60.543232",
   "geolng": "30.321432",
-  "map_url": "qwerty-12345-azerty",
+  "map_id": "qwerty-12345-azerty",
   "description": "My place description goes here.",
   "published": true,
   "comments_enabled": true,
@@ -95,10 +95,10 @@ POST https://place.guru/publicapi/places?key=YOUR_API_KEY
 ```
 
 #### JSON Response
-Note the `url` field, this is the identifier of a place. 
+
 ```
 {
-  "url": "xljh6of-nuntyhp-n3mde0p",
+  "id": "xljh6of-nuntyhp-n3mde0p",
   "name": "My first API Place",
   "geolat": "60.543232",
   "geolng": "30.321432",
