@@ -9,7 +9,7 @@ POST /publicapi/maps/{id}/restore
 
 #### JSON Request
 ```
-POST https://place.guru/publicapi/maps/onao39p-rmqj3rq-nnnkk2f/restore?key=YOUR_API_KEY
+POST https://place.guru/publicapi/maps/onao39p-rmqj3rq-nnnkk2f/restore
 ```
 
 #### JSON Response
