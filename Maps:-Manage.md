@@ -96,7 +96,9 @@ POST /publicapi/maps/{id}/remove
 ## Example
 
 #### JSON Request
-`POST https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq/remove?key=YOUR_API_KEY`
+```
+POST https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq/remove
+```
 
 ```
 {
