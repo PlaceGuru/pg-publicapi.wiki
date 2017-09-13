@@ -12,8 +12,8 @@ This is basically the *model* used when creating or updating Places.
 - `address` (required without geolat & geolng)
   - **Valid values:** Text string of maximum 255 characters
   - **Note:** If you add places without the `geolat` and `geolng` attributes, and only an address, our server will figure out the appropriate coordinates based on the `address` attribute. This can take a few moments though. While the server is figuring out the coordinates, the `geolat` and `geolng` attributes will temporarily be `-1024` in the server response. 
-- `map_url` (optional)
-  - **Valid values:** `url` identifier of the Map you want to immediately attach this Place to upon creation/update
+- `map_id` (optional)
+  - **Valid values:** `id` of the Map you want to immediately attach this Place to upon creation/update
 - `description` (optional)
   - **Valid values:** Text string of maximum 65554 characters, supports **markdown** format
 - `published` (optional)
