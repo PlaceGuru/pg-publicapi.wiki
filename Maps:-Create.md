@@ -7,7 +7,7 @@ POST /publicapi/maps
 #### JSON request
 
 ```
-POST https://place.guru/publicapi/maps?key=YOUR_API_KEY
+POST https://place.guru/publicapi/maps
 ```
 
 ```JSON
