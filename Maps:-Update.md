@@ -15,7 +15,7 @@ Regarding arrays, such as `personas`, `tags`, `videos`, `links` and `events`:
 If you add them to your request, the whole previous array will be overwritten.  
 So, if you already had 1 persona for example, if you want to add a 2nd, you have to send both personas in the request.
 
-This API-endpoint only allows you to update the fields of a Map. If you want to **add or remove Places and Maps**, please refer to the corresponding page. 
+This API-endpoint only allows you to update the fields of a Map. If you want to **add or remove Places**, please refer to the corresponding page. 
 
 ## Example
 
@@ -80,7 +80,7 @@ PUT https://place.guru/publicapi/maps/xljh6of-nuntyhp-n3mde0p
   "tags": [
     "tag",
     "your",
-    "place",
+    "map",
     "awesome"
   ],
 
@@ -133,7 +133,7 @@ PUT https://place.guru/publicapi/maps/xljh6of-nuntyhp-n3mde0p
       "title": "Your company title"
     }
   ],
-  "tags": [ "tag", "your", "place", "awesome" ],
+  "tags": [ "tag", "your", "map", "awesome" ],
   "custom_url": "my_custom_url"
 }
 ```
