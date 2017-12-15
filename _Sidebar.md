@@ -25,11 +25,16 @@
 * [Create](https://github.com/PlaceGuru/pg-publicapi/wiki/Collections:-Create)
 * [Get All](https://github.com/PlaceGuru/pg-publicapi/wiki/Collections:-Get-All)
 * [Get](https://github.com/PlaceGuru/pg-publicapi/wiki/Collections:-Get)
+* [Update](https://github.com/PlaceGuru/pg-publicapi/wiki/Maps:-Update)
+* [Delete](https://github.com/PlaceGuru/pg-publicapi/wiki/Maps:-Delete)
+* [Restore](https://github.com/PlaceGuru/pg-publicapi/wiki/Maps:-Restore)
+* [Add/remove Places from Map](https://github.com/PlaceGuru/pg-publicapi/wiki/Maps:-Manage)
 
 
 ## Images
 * [Add/remove from Place](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Places)
 * [Add/remove from Map](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Maps)
+* [Add/remove from Map](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Collections)
 
 ## Custom Markers
 * [Get All](https://github.com/PlaceGuru/pg-publicapi/wiki/Custom-Markers:-Get-All)
