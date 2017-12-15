@@ -28,7 +28,7 @@
 * [Update](https://github.com/PlaceGuru/pg-publicapi/wiki/Collections:-Update)
 * [Delete](https://github.com/PlaceGuru/pg-publicapi/wiki/Collections:-Delete)
 * [Restore](https://github.com/PlaceGuru/pg-publicapi/wiki/Collections:-Restore)
-* [Add/remove Maps from Collections](https://github.com/PlaceGuru/pg-publicapi/wiki/Collections:-Manage)
+* [Add/remove Maps from Collection](https://github.com/PlaceGuru/pg-publicapi/wiki/Collections:-Manage)
 
 
 ## Images
