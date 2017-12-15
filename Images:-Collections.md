@@ -1,6 +1,6 @@
 ## Add image to Collection
 ```
-POST /publicapi/collections/{id}/images?key=YOUR_API_KEY
+POST /publicapi/collections/{id}/images
 ```
 
 #### URL parameters
