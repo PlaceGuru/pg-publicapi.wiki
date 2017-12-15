@@ -27,16 +27,16 @@ POST https://place.guru/publicapi/collections
 ```
 {
   "id": "xljh6of-nuntyhp-n3mde0p",
-  "name": "My first API Map",
+  "name": "My first API Collection",
   "published": true,
   "mails_enabled": false,
   "comments_enabled": true,
-  "description": "My Map description goes here.",
+  "description": "My Collection description goes here.",
   "custom_url": "my_custom_url",
   "tags": [
     "tag",
     "your",
-    "map"
+    "collection"
   ]
 }
 ```
