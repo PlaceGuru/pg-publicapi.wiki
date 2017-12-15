@@ -40,7 +40,7 @@ You can view images by going to the url
 
 ## Remove image from Map
 ```
-DELETE /publicapi/maps/{id}/images/{image_id}?key=YOUR_API_KEY
+DELETE /publicapi/maps/{id}/images/{image_id}
 ```
 
 #### URL parameters
