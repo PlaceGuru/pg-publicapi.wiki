@@ -24,6 +24,7 @@
 * [Structure](https://github.com/PlaceGuru/pg-publicapi/wiki/Collections:-Structure)
 * [Create](https://github.com/PlaceGuru/pg-publicapi/wiki/Collections:-Create)
 * [Get All](https://github.com/PlaceGuru/pg-publicapi/wiki/Collections:-Get-All)
+* [Get](https://github.com/PlaceGuru/pg-publicapi/wiki/Collections:-Get)
 
 
 ## Images
