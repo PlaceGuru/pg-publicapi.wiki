@@ -1,6 +1,6 @@
 ## Add image to Map
 ```
-POST /publicapi/maps/{id}/images?key=YOUR_API_KEY
+POST /publicapi/maps/{id}/images
 ```
 
 #### URL parameters
