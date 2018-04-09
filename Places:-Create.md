@@ -5,7 +5,7 @@ POST /publicapi/places
 ## Example
 
 #### JSON request
-**Note:** You can immediately add a Place to a Map by using the optional `map_id` attribute.
+**Note:** You can immediately add a Place to a List by using the optional `list_id` attribute.
 
 ```
 POST https://place.guru/publicapi/places
@@ -16,7 +16,7 @@ POST https://place.guru/publicapi/places
   "name": "My first API Place",
   "geolat": "60.543232",
   "geolng": "30.321432",
-  "map_id": "qwerty-12345-azerty",
+  "list_id": "qwerty-12345-azerty",
   "description": "My place description goes here.",
   "published": true,
   "comments_enabled": true,
