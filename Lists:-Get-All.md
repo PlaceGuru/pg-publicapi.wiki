@@ -1,16 +1,16 @@
 ```
-GET /publicapi/maps
+GET /publicapi/lists
 ```
 
-Returns a collection of all your Maps.  
-This does **not** include the places attached to these maps.
+Returns a collection of all your Lists.  
+This does **not** include the places attached to these lists.
 
 ## Example
 
 #### JSON request
 
 ```
-GET https://place.guru/publicapi/maps
+GET https://place.guru/publicapi/lists
 ```
 
 #### JSON response
@@ -20,8 +20,8 @@ GET https://place.guru/publicapi/maps
 [
     {
         "id": "snpxdnn-9wycamd-togvroq",
-        "name": "My first API Map",
-        "description": "My Map description goes here.",
+        "name": "My first API List",
+        "description": "My List description goes here.",
         "published": true,
         "address": "SomeRoad 13, SomeCity",
         "phone_number": "123-45678-90",
@@ -101,8 +101,8 @@ GET https://place.guru/publicapi/maps
     },
     {
         "id": "q1pwd1r-bj9uuqf-l8uzppb",
-        "name": "Some other map",
-        "description": "My Map description goes here.",
+        "name": "Some other List",
+        "description": "My List description goes here.",
         "published": true,
         "address": "SomeRoad 13, SomeCity",
         "phone_number": "123-45678-90",
