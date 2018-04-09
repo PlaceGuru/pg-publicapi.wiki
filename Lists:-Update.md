@@ -1,12 +1,12 @@
 ```
-PUT /publicapi/maps/{id}
+PUT /publicapi/lists/{id}
 ```
 
 #### URL parameters
-- `id` The identifier of a Map
+- `id` The identifier of a List
 
 #### Note
-Updating a Map uses the same structure as the one used for creating a Map.  
+Updating a List uses the same structure as the one used for creating a List.  
 If you want to empty a field, just add the key of the field, and an empty string/array after.
 
 Fields that are not specified, won't be changed.
@@ -15,16 +15,16 @@ Regarding arrays, such as `personas`, `tags`, `videos`, `links` and `events`:
 If you add them to your request, the whole previous array will be overwritten.  
 So, if you already had 1 persona for example, if you want to add a 2nd, you have to send both personas in the request.
 
-This API-endpoint only allows you to update the fields of a Map. If you want to **add or remove Places**, please refer to the corresponding page. 
+This API-endpoint only allows you to update the fields of a List. If you want to **add or remove Places**, please refer to the corresponding page. 
 
 ## Example
 
-#### Original Map
+#### Original List
 ```
 {
   "id": "xljh6of-nuntyhp-n3mde0p",
-  "name": "My first API Map",
-  "description": "My Map description goes here.",
+  "name": "My first API List",
+  "description": "My List description goes here.",
   "published": true,
   "comments_enabled": true,
   "mails_enabled": false,
@@ -71,7 +71,7 @@ This API-endpoint only allows you to update the fields of a Map. If you want to 
 #### JSON Request
 
 ```
-PUT https://place.guru/publicapi/maps/xljh6of-nuntyhp-n3mde0p
+PUT https://place.guru/publicapi/lists/xljh6of-nuntyhp-n3mde0p
 ```
 
 ```
@@ -80,7 +80,7 @@ PUT https://place.guru/publicapi/maps/xljh6of-nuntyhp-n3mde0p
   "tags": [
     "tag",
     "your",
-    "map",
+    "list",
     "awesome"
   ],
 
@@ -108,8 +108,8 @@ PUT https://place.guru/publicapi/maps/xljh6of-nuntyhp-n3mde0p
 ```
 {
   "url": "xljh6of-nuntyhp-n3mde0p",
-  "name": "My first API Map",
-  "description": "My Map description goes here.",
+  "name": "My first API List",
+  "description": "My List description goes here.",
   "published": true,
   "comments_enabled": true,
   "mails_enabled": false,
@@ -133,7 +133,7 @@ PUT https://place.guru/publicapi/maps/xljh6of-nuntyhp-n3mde0p
       "title": "Your company title"
     }
   ],
-  "tags": [ "tag", "your", "map", "awesome" ],
+  "tags": [ "tag", "your", "list", "awesome" ],
   "custom_url": "my_custom_url"
 }
 ```
