@@ -3,7 +3,7 @@ GET /publicapi/collections
 ```
 
 Returns a collection of all your Collections.  
-This does **not** include the places attached to these collections.
+This does **not** include the Lists attached to these collections.
 
 ## Example
 
