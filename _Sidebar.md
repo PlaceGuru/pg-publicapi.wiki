@@ -42,7 +42,6 @@
 
 ## Images
 * [Add/remove from Place](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Places)
-* [Add/remove from Map](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Maps)
 * [Add/remove from List](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Lists)
 * [Add/remove from Collection](https://github.com/PlaceGuru/pg-publicapi/wiki/Images:-Collections)
 
