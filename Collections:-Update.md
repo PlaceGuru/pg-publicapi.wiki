@@ -11,7 +11,7 @@ If you want to empty a field, just add the key of the field, and an empty string
 
 Fields that are not specified, won't be changed.
 
-This API-endpoint only allows you to update the fields of a Collection. If you want to **add or remove Maps**, please refer to the corresponding page. 
+This API-endpoint only allows you to update the fields of a Collection. If you want to **add or remove Lists**, please refer to the corresponding page. 
 
 ## Example
 
