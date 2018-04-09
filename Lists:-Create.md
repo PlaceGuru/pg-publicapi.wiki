@@ -1,5 +1,5 @@
 ```
-POST /publicapi/maps
+POST /publicapi/lists
 ```
 
 ## Example
@@ -7,13 +7,13 @@ POST /publicapi/maps
 #### JSON request
 
 ```
-POST https://place.guru/publicapi/maps
+POST https://place.guru/publicapi/lists
 ```
 
 ```JSON
 {
-  "name": "My first API Map",
-  "description": "My Map description goes here.",
+  "name": "My first API List",
+  "description": "My List description goes here.",
   "published": true,
   "comments_enabled": true,
   "mails_enabled": false,
@@ -94,11 +94,11 @@ POST https://place.guru/publicapi/maps
 ```
 {
   "id": "xljh6of-nuntyhp-n3mde0p",
-  "name": "My first API Map",
+  "name": "My first API List",
   "published": true,
   "mails_enabled": false,
   "comments_enabled": true,
-  "description": "My Map description goes here.",
+  "description": "My List description goes here.",
   "address": "SomeRoad 13, SomeCity",
   "phone_number": "123-45678-90",
   "email": "you@company.com",
@@ -170,7 +170,7 @@ POST https://place.guru/publicapi/maps
   "tags": [
     "tag",
     "your",
-    "map"
+    "list"
   ]
 }
 ```
