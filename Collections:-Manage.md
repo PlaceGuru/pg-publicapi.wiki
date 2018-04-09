@@ -8,8 +8,8 @@ POST /publicapi/collections/{id}/add
 
 #### Arguments
 
-- `maps` (optional)
-  - **Valid values:** Array of ids for Maps you want to attach
+- `lists` (optional)
+  - **Valid values:** Array of ids for Lists you want to attach
     - **Example:** `[ "q0ialsa-olpru23-wfcppax" , "ycn1ly5-gpqwwrg-91yvi8a" ]`
 
 ## Example
@@ -21,7 +21,7 @@ POST https://place.guru/publicapi/collections/snpxdnn-9wycamd-togvroq/add
 
 ```
 {
-  "maps": [
+  "lists": [
     "q0ialsa-olpru23-wfcppax",
     "ycn1ly5-gpqwwrg-91yvi8a"
   ]
@@ -44,9 +44,9 @@ POST https://place.guru/publicapi/collections/snpxdnn-9wycamd-togvroq/add
     "images": [],
     "tags": [],
     "custom_url": null,
-    "maps": [
+    "lists": [
         {
-            "name": "Some other map",
+            "name": "Some other List",
             "id": "ycn1ly5-gpqwwrg-91yvi8a",
             "description": null,
             "places": [
@@ -54,9 +54,9 @@ POST https://place.guru/publicapi/collections/snpxdnn-9wycamd-togvroq/add
             ]
         },
         {
-            "name": "My first API Map",
+            "name": "My first API List",
             "id": "q0ialsa-olpru23-wfcppax",
-            "description": "My map description goes here.",
+            "description": "My List description goes here.",
             "places": [
                ...
             ]
@@ -65,7 +65,7 @@ POST https://place.guru/publicapi/collections/snpxdnn-9wycamd-togvroq/add
 }
 ```
 
-## Remove Maps from Collections
+## Remove Lists from Collections
 ```
 POST /publicapi/collections/{id}/remove
 ```
@@ -75,8 +75,8 @@ POST /publicapi/collections/{id}/remove
 
 #### Arguments
 
-- `maps` (optional)
-  - **Valid values:** Array of ids for Maps you want to remove
+- `lists` (optional)
+  - **Valid values:** Array of ids for Lists you want to remove
     - **Example:** `[ "azerty1-432rez43-432azer" , "qwerty45-432rez43-432azer" ]`
 
 ## Example
@@ -88,7 +88,7 @@ POST https://place.guru/publicapi/collections/snpxdnn-9wycamd-togvroq/remove
 
 ```
 {
-  "maps": [
+  "lists": [
     "azerty1-432rez43-432azer",
     "qwerty45-432rez43-432azer"
   ]
@@ -110,6 +110,6 @@ POST https://place.guru/publicapi/collections/snpxdnn-9wycamd-togvroq/remove
     "images": [],
     "tags": [],
     "custom_url": null,
-    "maps": []
+    "lists": []
 }
 ```
