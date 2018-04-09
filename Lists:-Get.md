@@ -1,23 +1,23 @@
 ```
-GET /publicapi/maps/{id}
+GET /publicapi/lists/{id}
 ```
 
 #### URL parameters
-- `id` The identifier of a Map
+- `id` The identifier of a List
 
-Returns a single map by its `id`.
+Returns a single list by its `id`.
 
-In addition to the properties of the map, there is an extra array:
+In addition to the properties of the list, there is an extra array:
 
 * `places`  
-This array contains all the Places that belong to this Map
+This array contains all the Places that belong to this list
 
 ## Example
 
 #### JSON request
 
 ```
-GET https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq
+GET https://place.guru/publicapi/lists/snpxdnn-9wycamd-togvroq
 ```
 
 #### JSON response
@@ -26,8 +26,8 @@ GET https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq
 ```
 {
     "id": "snpxdnn-9wycamd-togvroq",
-    "name": "My first API Map",
-    "description": "My Map description goes here.",
+    "name": "My first API List",
+    "description": "My List description goes here.",
     "published": true,
     "address": "SomeRoad 13, SomeCity",
     "phone_number": "123-45678-90",
@@ -105,7 +105,7 @@ GET https://place.guru/publicapi/maps/snpxdnn-9wycamd-togvroq
     "tags": [
         "tag",
         "your",
-        "map"
+        "List"
     ],
     "custom_url": "my_custom_url",
     "places": [
