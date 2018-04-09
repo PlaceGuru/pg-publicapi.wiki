@@ -8,7 +8,7 @@ This is basically the *model* used when creating or updating Collections.
 - `description` (optional)
   - **Valid values:** Text string of maximum 65554 characters, supports **markdown** format
 - `published` (optional)
-  - **Description:** Whether the Map shows up in explore or not
+  - **Description:** Whether the Collection shows up in explore or not
   - **Valid values:** `true` or `false`
   - **Default:** `false`
 - `comments_enabled` (optional)
@@ -16,7 +16,7 @@ This is basically the *model* used when creating or updating Collections.
   - **Valid values:** `true` or `false`
   - **Default:** `true`
 - `mails_enabled` (optional)
-  - **Description:** Enable e-mail updates when there is activity in the Map (new comments)
+  - **Description:** Enable e-mail updates when there is activity in the Collection (new comments)
   - **Valid values:** `true` or `false`
   - **Default:** `true`
 - `tags` (optional)
@@ -26,7 +26,7 @@ This is basically the *model* used when creating or updating Collections.
     [ 
       "tag", 
       "your",
-      "map" 
+      "collection" 
     ]
     ```
 - `custom_url` (optional)
