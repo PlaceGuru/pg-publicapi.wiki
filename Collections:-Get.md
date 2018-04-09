@@ -5,12 +5,12 @@ GET /publicapi/collections/{id}
 #### URL parameters
 - `id` The identifier of a Collection
 
-Returns a single map by its `id`.
+Returns a single Collection by its `id`.
 
 In addition to the properties of the collection, there is an extra array:
 
-* `maps`  
-This array contains all the Maps (and their Places) that belong to this Collection
+* `lists`  
+This array contains all the Lists (and their Places) that belong to this Collection
 
 ## Example
 
@@ -34,9 +34,9 @@ GET https://place.guru/publicapi/collections/snpxdnn-9wycamd-togvroq
     "images": [],
     "tags": [],
     "custom_url": null,
-    "maps": [
+    "lists": [
         {
-            "name": "My pretty map",
+            "name": "My pretty list",
             "description": "Some description",
             "id": "te0qeor-zddoz2p-hpjxyhy",
             "images": [
